@@ -1,0 +1,23 @@
+{
+    "name": "yakov/yiddish-php",
+    "description": "A PHP library for processing Yiddish text - transliteration, loshn-koydesh pronunciation, and text normalization",
+    "type": "library",
+    "keywords": ["yiddish", "transliteration", "hebrew", "loshn-koydesh", "text-processing"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Yakov",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Yakov\\Yiddish\\": "src/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
